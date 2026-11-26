@@ -1,6 +1,6 @@
 # ALM project
 
-ALM project is a self developed AI model trained purely on human text
+ALM project is a self developed AI model trained purely on human text.
 
 Built with zero external pretrained weights or downloads, `ALM_v0_L` implements a modern decoder-only Transformer architecture and full local training/inference pipeline optimized for `float32` CPU execution (including Intel `x86_64` macOS with AVX2/MKL).
 
