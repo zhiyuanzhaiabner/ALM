@@ -1,0 +1,16 @@
+# Virtual environment & Python caches
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# macOS Finder metadata
+.DS_Store
+
+# Model checkpoints & binary training data
+checkpoints/*.pt
+checkpoints/*.pt.tmp
+!checkpoints/.gitkeep
+data/*.bin
+data/raw_text/*
+!data/raw_text/.gitkeep
