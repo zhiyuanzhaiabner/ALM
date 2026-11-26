@@ -14,10 +14,6 @@ Built with zero external pretrained weights or downloads, `ALM_v0_L` implements 
 ## Architecture
 
 Implemented from scratch in [`model.py`](model.py):
-
-- **Parameters:** `35,151,840` (`35.15M`) with weight tying between input token embeddings and the output LM head
-- **Tokenizer:** Custom local 4,096-vocab Byte-Level BPE (`tokenizer/bpe_4k.json`) with dedicated special tokens `<|pad|>`, `<|bos|>`, `<|eos|>`, `<|unk|>`, `<|think|>`, `<|/think|>`
-- **Layers & Dimensions:** `n_layers = 8`, `dim = 480`, `n_heads = 8` (`head_dim = 60`), `ffn_dim = 2240`, `max_seq_len = 384`, `dropout = 0.1`
 - **Core Components:**
   - Pre-norm **RMSNorm**
   - **Rotary Position Embeddings (RoPE)** in `float32`
