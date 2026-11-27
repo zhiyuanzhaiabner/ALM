@@ -6,7 +6,9 @@ Built with zero external pretrained weights or downloads, `ALM_v0_L` implements 
 
 ## Release Status (Version 0 Family)
 
-- **`v0.0.5` (Current Pre-Release):** Trained for **50 optimizer steps** (`307,200` tokens) as an early pre-release checkpoint in the version 0 family.
+- **`v0.0.5` (Pre-Release):** Trained for **50 optimizer steps** (`307,200` tokens) as an early pre-release checkpoint in the version 0 family.
+- **`v0.2.0` (Pre-Release):** Trained for **200 optimizer steps** mastered <|think|> tags
+- **`v0.2.5` (Current Pre-Release):** Trained with 250 optimizer steps ** mastered output structure
 - **`v0.7.5` (First Mature Target):** Planned at **750 optimizer steps** (`4.61M` tokens) across the full cosine learning rate schedule.
 
 ---
